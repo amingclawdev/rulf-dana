@@ -1,0 +1,200 @@
+{
+  "all": {
+    "v4": {
+      "correct_return": 19,
+      "wrong_return": 3,
+      "correct_accept": 57,
+      "wrong_accept": 40,
+      "invalid_should_return": 1,
+      "invalid_should_accept": 0
+    },
+    "v5": {
+      "correct_return": 41,
+      "wrong_return": 7,
+      "correct_accept": 53,
+      "wrong_accept": 19,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    }
+  },
+  "Astra": {
+    "v4": {
+      "correct_return": 3,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 3,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    },
+    "v5": {
+      "correct_return": 6,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 0,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    }
+  },
+  "Fable": {
+    "v4": {
+      "correct_return": 3,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 3,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    },
+    "v5": {
+      "correct_return": 6,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 0,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    }
+  },
+  "Haiku": {
+    "v4": {
+      "correct_return": 0,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 6,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    },
+    "v5": {
+      "correct_return": 0,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 6,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    }
+  },
+  "Luna": {
+    "v4": {
+      "correct_return": 4,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 2,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    },
+    "v5": {
+      "correct_return": 6,
+      "wrong_return": 5,
+      "correct_accept": 1,
+      "wrong_accept": 0,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    }
+  },
+  "Opus": {
+    "v4": {
+      "correct_return": 0,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 5,
+      "invalid_should_return": 1,
+      "invalid_should_accept": 0
+    },
+    "v5": {
+      "correct_return": 4,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 2,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    }
+  },
+  "Opus 5.6": {
+    "v4": {
+      "correct_return": 0,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 6,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    },
+    "v5": {
+      "correct_return": 3,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 3,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    }
+  },
+  "Sol": {
+    "v4": {
+      "correct_return": 4,
+      "wrong_return": 1,
+      "correct_accept": 5,
+      "wrong_accept": 2,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    },
+    "v5": {
+      "correct_return": 6,
+      "wrong_return": 1,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    }
+  },
+  "Sonnet": {
+    "v4": {
+      "correct_return": 0,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 6,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    },
+    "v5": {
+      "correct_return": 3,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 3,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    }
+  },
+  "Sonnet 5.6": {
+    "v4": {
+      "correct_return": 0,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 6,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    },
+    "v5": {
+      "correct_return": 1,
+      "wrong_return": 0,
+      "correct_accept": 6,
+      "wrong_accept": 5,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    }
+  },
+  "Terra": {
+    "v4": {
+      "correct_return": 5,
+      "wrong_return": 2,
+      "correct_accept": 4,
+      "wrong_accept": 1,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    },
+    "v5": {
+      "correct_return": 6,
+      "wrong_return": 1,
+      "correct_accept": 5,
+      "wrong_accept": 0,
+      "invalid_should_return": 0,
+      "invalid_should_accept": 0
+    }
+  }
+}

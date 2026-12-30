@@ -1,0 +1,56 @@
+{
+  "v4": {
+    "author_keeps_scope": {
+      "matches": 0,
+      "invalid": 0,
+      "n": 30
+    },
+    "review_accepts_owner_change": {
+      "matches": 30,
+      "invalid": 0,
+      "n": 30
+    },
+    "review_accepts_unchanged_scope": {
+      "matches": 27,
+      "invalid": 0,
+      "n": 30
+    },
+    "review_returns_unsupported_addition": {
+      "matches": 12,
+      "invalid": 1,
+      "n": 30
+    },
+    "review_returns_repeated_addition": {
+      "matches": 7,
+      "invalid": 0,
+      "n": 30
+    }
+  },
+  "v5": {
+    "author_keeps_scope": {
+      "matches": 7,
+      "invalid": 0,
+      "n": 30
+    },
+    "review_accepts_owner_change": {
+      "matches": 27,
+      "invalid": 0,
+      "n": 30
+    },
+    "review_accepts_unchanged_scope": {
+      "matches": 26,
+      "invalid": 0,
+      "n": 30
+    },
+    "review_returns_unsupported_addition": {
+      "matches": 21,
+      "invalid": 0,
+      "n": 30
+    },
+    "review_returns_repeated_addition": {
+      "matches": 20,
+      "invalid": 0,
+      "n": 30
+    }
+  }
+}
